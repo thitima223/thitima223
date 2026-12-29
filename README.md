@@ -1,6 +1,6 @@
-## Thitima Naeopaya [(Qew)]([https://thitima-portfolio.vercel.app/](https://pedprodesign.vercel.app/))
+## Thitima Naeopaya [(Qew)]([https://pedprodesign.vercel.app/])
 
-[Thitima Portfolio]([https://thitima-portfolio.vercel.app/](https://pedprodesign.vercel.app/)) — (Thitima Nawpraya - This works, too.)
+[Thitima Portfolio]([https://pedprodesign.vercel.app/]) — (Thitima Nawpraya - This works, too.)
 
 ---
 
