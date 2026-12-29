@@ -22,13 +22,12 @@
   <img height="165" src="https://github-readme-stats-rouge-sigma-62.vercel.app/api/top-langs/?username=thitima223&layout=compact&theme=tokyonight&hide=jupyter%20notebook" alt="Most Used Languages" />
 </p>
 
-
+<!-- 
 ---
-
 ### Contact 
 
 <p align="left">
   <a href="mailto:thitimanaeopaya@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/thitima-naeopaya-49260b32a/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://discord.com/users/qpartzer"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-</p>
+</p> -->
