@@ -15,13 +15,14 @@
   <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberry-pi&logoColor=white" height="28" />
 </p>
 
-### Software develops
+### Software Development
 
 <p align="left">
-  <img height="175" src="https://vercel.app" alt="Top Languages by Repo" />
-  <img height="175" src="https://vercel.app" alt="Most Used Languages" />
-  <!-- <img src="https://github-readme-stats.vercel.app/api?username=thitima223&layout=compact&theme=tokyonight&count_private=true" /> -->
-</p> <!--https://github-readme-stats-rouge-sigma-62.vercel.app/api/top-langs/?username=thitima223&layout=compact&theme=tokyonight&count_private=true-->
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thitima223&theme=tokyonight" alt="Top Languages by Repo" />
+  <img height="165" src="https://github-readme-stats-rouge-sigma-62.vercel.app/api/top-langs/?username=thitima223&layout=compact&theme=tokyonight&hide=jupyter%20notebook" alt="Most Used Languages" />
+</p>
+
+
 ---
 
 ### Contact 
