@@ -24,7 +24,7 @@
 <img src="https://img.shields.io/badge/SolidWorks-E4DAF2?style=for-the-badge&logo=dassaultsystemes&logoColor=333333" alt="SolidWorks" />&nbsp;
 <img src="https://img.shields.io/badge/Autodesk%20Fusion-D5EBE0?style=for-the-badge&logo=autodesk&logoColor=333333" alt="Autodesk Fusion" />
 
-<br /><br />
+<br />
 
 ---
 <p align="left">
