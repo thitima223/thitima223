@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExdXRoN3Q3ZDNlY2doMTN6cjNhYXRiZWRoc2VnM3JzeXozMXhzZGowZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/pY8jLmZw0ElqvVeRH4/giphy.gif" width="90" alt="Cute Cat" />
-
 ## Thitima Naeopaya - [Qew](https://pedprodesign.vercel.app/)
 
 
